@@ -14,7 +14,7 @@ O repositório está organizado em diferentes diretórios, cada um abordando um 
 LP/
 ├── File/
 ├── Calculator/
-├── Matrces/
+├── Matrices/
 ├── Vectors/
 └── README.md
 ```

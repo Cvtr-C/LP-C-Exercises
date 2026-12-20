@@ -12,10 +12,10 @@ O repositório está organizado em diferentes diretórios, cada um abordando um 
 
 ```text
 LP/
-├── Arquivo/
-├── Calculador/
-├── Matriz/
-├── Vetores/
+├── File/
+├── Calculator/
+├── Matrces/
+├── Vectors/
 └── README.md
 ```
 
